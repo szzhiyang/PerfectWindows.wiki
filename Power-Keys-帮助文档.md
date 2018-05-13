@@ -43,3 +43,9 @@
 [**其他信息**](Power-Keys-其他信息)
 
 >**一些需要您注意的事项。**
+
+<br>
+
+**如果 Power Keys 提升了您的 Windows 使用效率，不妨请我喝杯咖啡 :coffee:，想必也是非常愉悦的事情！** :pray::heart:
+
+![支付](https://github.com/szzhiyang/Pics/raw/master/PerfectWindows/Pay.jpg)
