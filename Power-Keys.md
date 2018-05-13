@@ -1,3 +1,9 @@
+**下载最新版本的 Power Keys**
+
+>[**32 位**](https://github.com/szzhiyang/PerfectWindows/raw/master/Power-Keys/Power-Keys-x86.exe)   [**64 位**](https://github.com/szzhiyang/PerfectWindows/raw/master/Power-Keys/Power-Keys-x64.exe)
+
+<br>
+
 [**启动器**](启动器)
 
 >**在一毫秒内启动应用、访问网站、打开文件、执行命令或者修改 Windows 设置。**
