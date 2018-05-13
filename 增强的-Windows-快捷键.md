@@ -14,4 +14,4 @@
 
 <br>
 
-[回到帮助主页](Power-Keys-帮助文档)
+[回到帮助主页](Power-Keys)
