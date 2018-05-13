@@ -14,4 +14,4 @@ Power Keys 是由 Ahk2Exe 生成的，您可以在 repository 中找到它的源
 
 <br>
 
-[回到帮助主页](Power-Keys-帮助文档)
+[回到帮助主页](Power-Keys)
