@@ -1,3 +1,7 @@
+> **键盘流效率工具中的瑞士军刀。**
+
+---
+
 **下载最新版本的 Power Keys**
 
 >[**32 位**](https://github.com/szzhiyang/PerfectWindows/raw/master/Power-Keys/Power-Keys-x86.exe)   [**64 位**](https://github.com/szzhiyang/PerfectWindows/raw/master/Power-Keys/Power-Keys-x64.exe)
