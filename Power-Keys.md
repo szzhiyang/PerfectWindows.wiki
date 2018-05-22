@@ -1,10 +1,16 @@
-> **键盘流效率工具中的瑞士军刀。**
+<br>
+
+> **键盘流效率软件中的瑞士军刀！**
+
+<br>
 
 ---
 
-**下载最新版本的 Power Keys**
+**立即下载最新版本的 Power Keys ！**
 
 >[**32 位**](https://github.com/szzhiyang/PerfectWindows/raw/master/Power-Keys/Power-Keys-x86.exe)   [**64 位**](https://github.com/szzhiyang/PerfectWindows/raw/master/Power-Keys/Power-Keys-x64.exe)
+
+---
 
 <br>
 
@@ -59,6 +65,10 @@
 [**其他信息**](Power-Keys-其他信息)
 
 >**一些需要您注意的事项。**
+
+<br>
+
+---
 
 <br>
 
