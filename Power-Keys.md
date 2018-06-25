@@ -1,34 +1,44 @@
 <br>
 
+**The Swiss Army knife in keyboard productivity App!**
+
 **键盘流效率软件中的瑞士军刀！**
 
 <br>
 
-## 功能大全
+## All functions 功能大全
 
 <br>
 
-[**启动器**](启动器)
+**Launcher 启动器**
 
->**借助全局快捷键启动应用、访问网站、打开文件、执行命令或者修改 Windows 设置。**
+> [**Launch Apps, visit website, open files or folders, run commands and modify Windows settings instantly with global hotkeys.**](Launcher)
 
-<br>
-
-[**空格编辑**](空格编辑)
-
->**码字从未如此流畅！**
+> [**借助全局快捷键极速启动应用、访问网站、打开文件、执行命令或者修改 Windows 设置。**](启动器)
 
 <br>
 
-[**数字小键盘**](数字小键盘)
+**Power Space 空格编辑**
 
->**在任何笔记本电脑上使用可以盲打的数字小键盘！**
+> [**Refine your typing experience!**](Power-Space)
+
+> [**码字从未如此流畅！**](空格编辑)
 
 <br>
 
-[**增强的 Windows 快捷键**](增强的-Windows-快捷键)
+**Numpad 数字小键盘**
 
->**切歌、调整音量、清空回收站、启动 Windows 计算器和截图工具、休眠 Windows……**
+> [**Use Numpad on any laptop!**](Numpad)
+
+> [**在任何笔记本电脑上使用可以盲打的数字小键盘！**](数字小键盘)
+
+<br>
+
+**Enhanced Windows hotkeys 增强的 Windows 快捷键**
+
+> [**Control music, adjust volume, clear recycle bin, launch Windows calculator and snipping tool, hibernate Windows...**](Enhanced-Windows-hotkeys)
+
+> [**切歌、调整音量、清空回收站、启动 Windows 计算器和截图工具、休眠 Windows……**](增强的-Windows-快捷键)
 
 <br>
 
@@ -56,9 +66,11 @@
 
 <br>
 
-[**其他信息**](Power-Keys-其他信息)
+**More info 其他信息**
 
->**一些需要您注意的事项。**
+> [**More info about Power Keys.**](Power-Keys-Info)
+
+> [**一些需要您注意的事项。**](Power-Keys-其他信息)
 
 <br>
 
