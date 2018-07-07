@@ -10,7 +10,7 @@
 |**`0`**|**启动计算器**
 |**`Delete`<br>`Shift + Delete`**|**打开回收站<br>清空回收站**
 |**`End`**|**休眠 Windows**
-|**`Page Up`<br>`Page Down`<br>`Esc`**|**放大<br>缩小屏幕<br>退出放大镜**
+|**`Page Up`<br>`Page Down`<br>`Esc`**|**放大屏幕<br>缩小屏幕<br>退出放大镜**
 
 <br>
 
