@@ -86,6 +86,8 @@
 
 > **仅需在浏览器地址栏中键入 `PowerKeys.GitHub.io` 即可直达本页面！**
 
+> **Power Keys 暂不支持 Windows XP。**
+
 <br>
 
 ## 支持作者
