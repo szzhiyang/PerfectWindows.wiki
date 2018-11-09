@@ -70,7 +70,7 @@
 
 > **Power Keys 暂不支持 Windows XP。**
 
-> **请您务必将 Power Keys 加入防病毒软件的白名单，因为防病毒软件会扰乱 Power Keys 的正常运作。**
+> **请务必将 Power Keys 添加至防病毒软件的白名单以确保其正常运作。**
 
 <br>
 
