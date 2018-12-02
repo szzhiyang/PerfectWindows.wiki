@@ -56,9 +56,17 @@
 
 <br>
 
-[**其他信息**](Power-Keys-其他信息)
+## 软件截图
 
->**一些需要您注意的事项。**
+![demo](https://user-images.githubusercontent.com/30952626/49336569-9d771600-f63f-11e8-87b3-c4d4b9f0dde9.png)
+
+---
+
+![demo](https://user-images.githubusercontent.com/30952626/49336660-a1a43300-f641-11e8-883b-21a68787d9a0.png)
+
+---
+
+![demo](https://user-images.githubusercontent.com/30952626/49336338-5a1aa880-f63b-11e8-91ee-7d3cc3089a71.png)
 
 <br>
 
