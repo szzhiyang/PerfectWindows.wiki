@@ -4,22 +4,23 @@
 
 <br>
 
-|[**光速启动**](光速启动)| [**空格编辑**](空格编辑) | [**多任务处理**](多任务处理) | [**徽标键增强**](徽标键增强)
-|:--|:--|:--|:--|
-|[**数字秒输**](数字秒输) | [**游戏模式**](游戏模式) | [**快捷键简化**](快捷键简化) | [**截图键增强**](截图键增强)
+|[**光速启动**](光速启动)| [**空格编辑**](空格编辑) 
+|:--|:--|
+||
+|[**数字秒输**](数字秒输) | [**游戏模式**](游戏模式)
+||
+|[**徽标键增强**](徽标键增强)| [**截图键增强**](截图键增强)
+||
+|[**多任务处理**](多任务处理)| [**快捷键简化**](快捷键简化) 
 
 <br>
 
-[**下载 32 位主程序**](https://github.com/szzhiyang/PerfectWindows/raw/master/Power-Keys/Power-Keys-x86.exe)|[**下载 64 位主程序**](https://github.com/szzhiyang/PerfectWindows/raw/master/Power-Keys/Power-Keys-x64.exe)|[**获取源代码**](https://github.com/szzhiyang/PerfectWindows/tree/master/Power-Keys)|
-|:--|:--|:--|
+[**下载 32 位主程序**](https://github.com/szzhiyang/PerfectWindows/raw/master/Power-Keys/Power-Keys-x86.exe)|[**下载 64 位主程序**](https://github.com/szzhiyang/PerfectWindows/raw/master/Power-Keys/Power-Keys-x64.exe)
+|:--|:--|
 
 <br>
 
 > ![tray](https://user-images.githubusercontent.com/30952626/49337320-b4703500-f64c-11e8-9c14-1e7a309c05f2.png)
-
-<br>
-
-
 
 <br>
 
