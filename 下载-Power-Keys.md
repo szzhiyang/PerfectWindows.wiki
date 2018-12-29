@@ -22,5 +22,3 @@
 <br>
 
 [回到主页](Power-Keys)
-
-<br>
