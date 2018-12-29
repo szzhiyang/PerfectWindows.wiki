@@ -1,5 +1,3 @@
-<br>
-
 如果您使用 Windows XP，请升级 Windows ；
 
 如果您使用 32 位 Windows，请 [**下载 32 位主程序**](https://github.com/szzhiyang/PerfectWindows/raw/master/Power-Keys/Power-Keys-x86.exe) ；
