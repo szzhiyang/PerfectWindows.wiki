@@ -1,19 +1,23 @@
 <br>
 
-**如果您使用 Windows XP，请升级 Windows，因为 Power Keys 不支持 Windows XP；**
+如果您使用 Windows XP，请升级 Windows ；
 
-**如果您使用 32 位 Windows，[请下载 32 位主程序](https://github.com/szzhiyang/PerfectWindows/raw/master/Power-Keys/Power-Keys-x86.exe) ；**
+如果您使用 32 位 Windows，请 [**下载 32 位主程序**](https://github.com/szzhiyang/PerfectWindows/raw/master/Power-Keys/Power-Keys-x86.exe) ；
 
-**如果您使用 64 位 Windows，[请下载 64 位主程序](https://github.com/szzhiyang/PerfectWindows/raw/master/Power-Keys/Power-Keys-x64.exe) 。**
+如果您使用 64 位 Windows，请 [**下载 64 位主程序**](https://github.com/szzhiyang/PerfectWindows/raw/master/Power-Keys/Power-Keys-x64.exe) 。
 
----
+<br>
 
-**初次运行 Power Keys 前，请务必将主程序添加到杀毒软件的白名单里。**
+**下载 Power Keys 后，请务必：**
 
-**初次运行 Power Keys 后，请务必在任务栏托盘找到 Power Keys 的小图标并右击它，了解其中的各个选项。**
+<br>
 
-**接着，打开 Power Keys 的帮助文档，逐一了解并尝试 Power Keys 的各个功能。**
+1. 将主程序添加到杀毒软件的白名单里
+2. 右击 **Power Keys** 的任务栏托盘图标，了解其菜单的各个选项
+3. 打开 **Power Keys** 的帮助文档，逐一了解并尝试 **Power Keys** 的各个功能
 
-**恭喜，您已经入门 Power Keys，一款强大到超乎您想象的快捷键神器！**
+<br>
 
-**当然，您还可以加入 Power Keys 官方 QQ 交流群 959910853 向开发者反馈问题或建议，并和其他用户一同分享使用 Power Keys 的技巧与心得。**
+**尽情享受 Power Keys 带来的高效而舒适的电脑使用体验吧！**
+
+<br>
