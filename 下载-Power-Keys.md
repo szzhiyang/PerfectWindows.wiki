@@ -1,8 +1,10 @@
-如果您使用 Windows XP，请升级 Windows ；
+如果您使用 macOS 或 Linux，请换用 Windows；
 
-如果您使用 32 位 Windows，请 [**下载 32 位主程序**](https://github.com/szzhiyang/PerfectWindows/raw/master/Power-Keys/Power-Keys-x86.exe) ；
+如果您使用 Windows XP，请升级 Windows；
 
-如果您使用 64 位 Windows，请 [**下载 64 位主程序**](https://github.com/szzhiyang/PerfectWindows/raw/master/Power-Keys/Power-Keys-x64.exe) 。
+如果您使用 32 位 Windows，请 [**下载 32 位主程序**](https://github.com/szzhiyang/PerfectWindows/raw/master/Power-Keys/Power-Keys-x86.exe)；
+
+如果您使用 64 位 Windows，请 [**下载 64 位主程序**](https://github.com/szzhiyang/PerfectWindows/raw/master/Power-Keys/Power-Keys-x64.exe)。
 
 <br>
 
