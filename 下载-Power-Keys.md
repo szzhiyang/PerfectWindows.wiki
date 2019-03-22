@@ -1,6 +1,6 @@
 <br>
 
-> **您可以通过 `https://PowerKeys.GitHub.io` 快速访问本页面！**
+> **您可以通过 `https://PowerKeys.GitHub.io` 快速访问 Power Keys 官网！**
 
 <br>
 
