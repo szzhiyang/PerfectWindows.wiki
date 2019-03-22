@@ -1,9 +1,5 @@
 <br>
 
-> **您可以通过 `https://PowerKeys.GitHub.io` 快速访问 Power Keys 官网！**
-
-<br>
-
 如果您使用 Windows XP，请升级 Windows；
 
 如果您使用 32 位 Windows，请 [**下载 32 位主程序**](https://github.com/szzhiyang/PerfectWindows/raw/master/Power-Keys/Power-Keys-x86.exe)；
