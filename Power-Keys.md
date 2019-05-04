@@ -1,24 +1,7 @@
 <br>
 
-> **`https://PowerKeys.GitHub.io`**
+**欢迎访问 Power Keys 全新官网：**
 
 <br>
 
-**借助强大易用且毫不冲突的快捷键**
-
-**彻底提升 Windows 的使用效率！**
-
-<br>
-
-|[**光速启动**](光速启动)| [**空格编辑**](空格编辑) 
-|:-:|:-:|
-||
-|[**数字秒输**](数字秒输) | [**游戏模式**](游戏模式)
-||
-|[**徽标键增强**](徽标键增强)| [**截图键增强**](截图键增强)
-||
-|[**多任务处理**](多任务处理)| [**快捷键简化**](快捷键简化) 
-|<br>|<br>
-|[**下载主程序**](下载-Power-Keys)|[**获取源代码**](https://github.com/szzhiyang/PerfectWindows/tree/master/Power-Keys)
-
-<br>
+**https://PowerKeys.GitHub.io**
